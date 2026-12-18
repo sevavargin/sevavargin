@@ -56,5 +56,4 @@
 
 ## Контакты
 
-- **Telegram:** [@SFVargin](https://t.me/SFVargin)
 - **Email:** varginseva@yandex.ru
